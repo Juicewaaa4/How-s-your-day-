@@ -1,4 +1,4 @@
-# pixel_day
+# How's your day?
 
 A new Flutter project.
 
