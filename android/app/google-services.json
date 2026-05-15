@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824476491629",
+    "project_id": "pixelday-e4d49",
+    "storage_bucket": "pixelday-e4d49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824476491629:android:5d0b2003eaaedf84070464",
+        "android_client_info": {
+          "package_name": "com.example.pixel_day"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChAxb8GbJV9SRG3YaQlm4t4IUcjvE-Ga0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

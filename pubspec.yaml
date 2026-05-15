@@ -1,0 +1,41 @@
+name: pixel_day
+description: A minimalist 1-second visual journal and habit tracker.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Notifications
+  flutter_local_notifications: ^17.2.4
+  timezone: ^0.9.4
+
+  # UI & Animations
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  flutter_animate: ^4.5.0
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.6.0
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.4.4
+  google_sign_in: ^6.3.0
+  image_picker: ^1.1.2
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
